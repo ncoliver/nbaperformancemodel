@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+scikit-learn
+kaggle
+pandas
+numpy
+fire
+pytest
+pytest-cov
+pylint
+transformers
+openai
+fastapi
